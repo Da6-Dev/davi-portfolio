@@ -18,7 +18,7 @@
 <div align="center">
   <em>A preview of the portfolio in action.</em>
   <br><br>
-  <img src="https://github.com/Da6-Dev/davi-portfolio/blob/master/cover.png?raw=true" alt="Portfolio Preview">
+  <img src="https://github.com/Da6-Dev/davi-portfolio/blob/master/cover.png?raw=true&v=2" alt="Portfolio Preview">
 </div>
 
 ---
