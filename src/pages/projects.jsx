@@ -49,7 +49,7 @@ function Projects() {
   useMetaTags(
     `Davi Passos | ${t('titles.projects')}`, 
     t('siteDescription'),
-    'https://github.com/Da6-Dev/Dav.I-Portifolio/blob/master/cover.png?raw=true' // Link para a sua imagem de preview
+    'https://github.com/Da6-Dev/davi-portfolio/blob/master/cover.png?raw=true' // Link para a sua imagem de preview
   );
 
   const [allProjects, setAllProjects] = useState([]);
@@ -88,6 +88,36 @@ function Projects() {
         <div className="text-center mb-12 opacity-0 animate-fade-in-up">
           <h2 className="text-4xl font-bold text-[var(--color-text-primary)]">{t('projects.title')}</h2>
           <p className="text-[var(--color-text-secondary)] mt-2">{t('projects.subtitle')}</p>
+        </div>
+
+        {/* Destaque Jogável: Shattered Mine 3D (itch.io embed) */}
+        <div className="mb-14 opacity-0 animate-fade-in-up bg-[var(--color-bg-card)] backdrop-blur-sm border border-[var(--color-border)] rounded-2xl overflow-hidden shadow-lg" style={{ animationDelay: '100ms' }}>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-center">
+            <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank" rel="noopener noreferrer" className="block overflow-hidden">
+              <img src="/shattered-mine-3d.gif" alt="Shattered Mine 3D gameplay" className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-300" />
+            </a>
+            <div className="p-6 md:p-8 flex flex-col gap-4">
+              <span className="inline-block w-fit text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">
+                Featured Game • Unity 6 + WebGL
+              </span>
+              <h3 className="text-3xl font-bold text-[var(--color-text-primary)]">Shattered Mine 3D</h3>
+              <p className="text-[var(--color-text-secondary)] text-sm leading-relaxed">
+                Tower defense em trilhos com ação em tempo real, evoluções, chefes e build jogável direto no navegador via itch.io.
+              </p>
+              <div className="w-full overflow-x-auto">
+                <iframe
+                  title="Shattered Mine 3D on itch.io"
+                  frameBorder="0"
+                  src="https://itch.io/embed/5730993?bg_color=0f172a&fg_color=e2e8f0&link_color=f59e0b&border_color=334155"
+                  width="552"
+                  height="167"
+                  className="max-w-full rounded-lg"
+                >
+                  <a href="https://davi-psss.itch.io/shattered-mine-3d">Shattered Mine 3D by davi_psss</a>
+                </iframe>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Secção de Filtros com Scroll Horizontal Inteligente */}

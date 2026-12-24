@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/Da6-Dev/Dav.I-Portifolio/blob/master/public/apple-touch-icon.png?raw=true" alt="Logo" width="100">
+  <img src="https://github.com/Da6-Dev/davi-portfolio/blob/master/public/apple-touch-icon.png?raw=true" alt="Logo" width="100">
   <h1><b>Portfólio Pessoal v2</b></h1>
   <p>Uma aplicação web moderna, dinâmica e multilíngue para exibir os meus projetos e competências.</p>
   
@@ -13,7 +13,7 @@
 <div align="center">
   <em>Uma pré-visualização do portfólio em ação.</em>
   <br><br>
-  <img src="https://github.com/Da6-Dev/Dav.I-Portifolio/blob/master/cover.png?raw=true" alt="Pré visualização do Portfólio">
+  <img src="https://github.com/Da6-Dev/davi-portfolio/blob/master/cover.png?raw=true" alt="Pré visualização do Portfólio">
 </div>
 
 ---

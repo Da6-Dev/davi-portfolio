@@ -10,7 +10,7 @@ function Contact() {
   useMetaTags(
     `Davi Passos | ${t('titles.contact')}`, 
     t('siteDescription'),
-    'https://github.com/Da6-Dev/Dav.I-Portifolio/blob/master/cover.png?raw=true' // Link para a sua imagem de preview
+    'https://github.com/Da6-Dev/davi-portfolio/blob/master/cover.png?raw=true' // Link para a sua imagem de preview
   );
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [status, setStatus] = useState('');
