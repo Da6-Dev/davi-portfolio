@@ -8,6 +8,7 @@
       <img src="https://img.shields.io/badge/Ver%20Ao%20Vivo-3b82f6?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo">
     </a>
     <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+    [![Build Check](https://github.com/Da6-Dev/davi-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Da6-Dev/davi-portfolio/actions/workflows/ci.yml)
   </p>
 
   <p><a href="README.en.md">🇺🇸 Read in English</a></p>
